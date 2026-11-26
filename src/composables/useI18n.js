@@ -7,7 +7,7 @@ const messages = {
   en: {
     nav: {
       brandName: 'ASTU CHIFFON',
-      brandTag: ,
+      brandTag: 'Ethiopian Cotton Couture',
       home: 'Home',
       process: 'Our Process',
       dresses: 'Dresses',
